@@ -1,0 +1,14 @@
+{
+  "id": "edge_match_002",
+  "puzzle_type": "EDGE_MATCH",
+  "title": "Second Connection",
+  "width": 2,
+  "height": 2,
+  "seed": 1307,
+  "solved_edges": [
+    [1, 4, 3, 2],
+    [2, 3, 1, 4],
+    [3, 2, 4, 1],
+    [1, 4, 2, 2]
+  ]
+}

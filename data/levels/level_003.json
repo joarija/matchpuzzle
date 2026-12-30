@@ -1,0 +1,14 @@
+{
+  "id": "edge_match_003",
+  "puzzle_type": "EDGE_MATCH",
+  "title": "Lasting Harmony",
+  "width": 2,
+  "height": 2,
+  "seed": 5721,
+  "solved_edges": [
+    [4, 1, 2, 3],
+    [3, 2, 4, 1],
+    [2, 3, 1, 4],
+    [4, 1, 3, 3]
+  ]
+}
